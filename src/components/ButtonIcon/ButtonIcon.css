@@ -1,0 +1,29 @@
+.ds-buttonicon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: calc(var(--spacing) * 10);
+  height: calc(var(--spacing) * 10);
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-surface-muted);
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.ds-buttonicon:hover:not(:disabled) {
+  background: var(--color-surface-muted-hover);
+}
+
+.ds-buttonicon:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+.ds-buttonicon:disabled {
+  background: var(--color-surface-disabled);
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}

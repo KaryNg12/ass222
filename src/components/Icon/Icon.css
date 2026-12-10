@@ -18,6 +18,11 @@
   height: calc(var(--spacing) * 5);
 }
 
+.ds-icon--xl {
+  width: calc(var(--spacing) * 6);
+  height: calc(var(--spacing) * 6);
+}
+
 .ds-icon--inherit { color: inherit; }
 .ds-icon--default { color: var(--color-text); }
 .ds-icon--secondary { color: var(--color-text-secondary); }

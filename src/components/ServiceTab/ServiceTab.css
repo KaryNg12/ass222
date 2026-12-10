@@ -1,0 +1,75 @@
+.ds-servicetab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--spacing) * 3);
+  width: calc(var(--spacing) * 15);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.ds-servicetab__tile {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: calc(var(--spacing) * 15.5);
+  height: calc(var(--spacing) * 15.5);
+  padding: calc(var(--spacing) * 1.5);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.ds-servicetab__media {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(var(--spacing) * 12);
+  height: calc(var(--spacing) * 12);
+  overflow: hidden;
+}
+
+.ds-servicetab:hover .ds-servicetab__tile::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--color-primary);
+  opacity: 0.1;
+}
+
+.ds-servicetab[aria-pressed="true"] .ds-servicetab__media {
+  border: 1.5px solid var(--color-primary);
+  border-radius: calc(var(--spacing) * 1.5);
+}
+
+/* The wash sits behind the picture, in the same order as the Figma layers. */
+.ds-servicetab[aria-pressed="true"] .ds-servicetab__media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--color-primary);
+  opacity: 0.2;
+}
+
+.ds-servicetab[aria-pressed="true"] .ds-servicetab__label {
+  font-family: var(--font-type-body-copy-16pt-semibold);
+  font-weight: 590;
+}
+
+.ds-servicetab__label {
+  font-family: var(--font-type-body-copy-16pt-regular);
+  font-size: var(--text-type-body-copy-16pt-regular);
+  font-weight: 400;
+  line-height: normal;
+  text-align: center;
+  white-space: nowrap;
+}

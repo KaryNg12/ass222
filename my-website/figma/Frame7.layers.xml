@@ -1,0 +1,7 @@
+Currently selected nodes:
+- 3404:3172: Frame 7
+
+
+<frame id="3404:3172" name="Frame 7" x="2907" y="-2163" width="183" height="39" />
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

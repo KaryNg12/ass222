@@ -256,6 +256,366 @@
         "decision": "approved",
         "tokensHash": "e138fc5ec4525d23eaf8db49f388a51523e0ac06fd8dfce099888c5037020e7d"
       }
+    },
+    "ServiceTab": {
+      "reviewVersion": 2,
+      "reviewer": "a",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/ij8RmKRqczK5m62XTs9Sel/kary-hw?node-id=418-3150&m=dev"
+      },
+      "scope": [
+        {
+          "props": {
+            "selected": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default, WithoutPicture, Row, Keyboard; appearance:true, pointer:true, keyboard:true; yes",
+      "reviewedAt": "2026-12-10T10:17:24.118Z",
+      "note": "yes",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src/components/ServiceTab/ServiceTab.stories.tsx",
+          "props": {
+            "selected": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "WithoutPicture",
+          "file": "src/components/ServiceTab/ServiceTab.stories.tsx",
+          "props": {
+            "selected": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Row",
+          "file": "src/components/ServiceTab/ServiceTab.stories.tsx",
+          "props": {
+            "selected": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Keyboard",
+          "file": "src/components/ServiceTab/ServiceTab.stories.tsx",
+          "props": {
+            "selected": false,
+            "type": "button"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "2259452445212623b42733474276ac19c5a569faa3f162d39c740e04c2c52a13",
+        "cssHash": "abb43411d43e1c14bd88ba99b207ab2d5a9cddd41a0be166e63d6835d4d20342",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "6fe1ee7d7489b3ff74eb394b8dfd7467daac538b8c84d694739dc807818fce16"
+      }
+    },
+    "ButtonIcon": {
+      "reviewVersion": 2,
+      "reviewer": "a",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/ij8RmKRqczK5m62XTs9Sel/kary-hw?node-id=420-8330&m=dev"
+      },
+      "scope": [
+        {
+          "props": {
+            "name": "profile",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "name": "menu",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "name": "search",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "name": "redirect",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "name": "previous",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "name": "next",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "name": "profile",
+            "disabled": true,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default, Assets, Assets, Assets, Assets, Assets, Assets, States, States, Keyboard; appearance:true, pointer:true, keyboard:true, disabled:true; yes",
+      "reviewedAt": "2026-12-10T10:17:54.671Z",
+      "note": "yes",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        },
+        {
+          "id": "disabled",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src/components/ButtonIcon/ButtonIcon.stories.tsx",
+          "props": {
+            "name": "profile",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Assets",
+          "file": "src/components/ButtonIcon/ButtonIcon.stories.tsx",
+          "props": {
+            "name": "profile",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Assets",
+          "file": "src/components/ButtonIcon/ButtonIcon.stories.tsx",
+          "props": {
+            "name": "menu",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Assets",
+          "file": "src/components/ButtonIcon/ButtonIcon.stories.tsx",
+          "props": {
+            "name": "search",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Assets",
+          "file": "src/components/ButtonIcon/ButtonIcon.stories.tsx",
+          "props": {
+            "name": "redirect",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Assets",
+          "file": "src/components/ButtonIcon/ButtonIcon.stories.tsx",
+          "props": {
+            "name": "previous",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Assets",
+          "file": "src/components/ButtonIcon/ButtonIcon.stories.tsx",
+          "props": {
+            "name": "next",
+            "type": "button"
+          }
+        },
+        {
+          "story": "States",
+          "file": "src/components/ButtonIcon/ButtonIcon.stories.tsx",
+          "props": {
+            "name": "profile",
+            "type": "button"
+          }
+        },
+        {
+          "story": "States",
+          "file": "src/components/ButtonIcon/ButtonIcon.stories.tsx",
+          "props": {
+            "name": "profile",
+            "disabled": true,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Keyboard",
+          "file": "src/components/ButtonIcon/ButtonIcon.stories.tsx",
+          "props": {
+            "name": "profile",
+            "type": "button"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "dfe0450fed2819813f4a1880787594cf826e160183493b9d66178c11d54611cb",
+        "cssHash": "f8230c83c0fbaf76f8a91483b9585f0c43ca4617fe0f6a83cae83fea0bb19d0b",
+        "dependencyHash": "e2f56e4842ea6024702849d737dee73caf4700b025cf706ca6675691e1ad2210"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "6fe1ee7d7489b3ff74eb394b8dfd7467daac538b8c84d694739dc807818fce16"
+      }
     }
-  }
+  },
+  "history": [
+    {
+      "component": "ServiceTab",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "1",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/ij8RmKRqczK5m62XTs9Sel/kary-hw?node-id=418-3150&m=dev"
+        },
+        "scope": [
+          {
+            "props": {
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Default, WithoutPicture, Row, Keyboard; appearance:true, keyboard:true; yes",
+        "reviewedAt": "2026-12-10T09:21:30.895Z",
+        "note": "yes",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Default",
+            "file": "src/components/ServiceTab/ServiceTab.stories.tsx",
+            "props": {
+              "type": "button"
+            }
+          },
+          {
+            "story": "WithoutPicture",
+            "file": "src/components/ServiceTab/ServiceTab.stories.tsx",
+            "props": {
+              "type": "button"
+            }
+          },
+          {
+            "story": "Row",
+            "file": "src/components/ServiceTab/ServiceTab.stories.tsx",
+            "props": {
+              "type": "button"
+            }
+          },
+          {
+            "story": "Keyboard",
+            "file": "src/components/ServiceTab/ServiceTab.stories.tsx",
+            "props": {
+              "type": "button"
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "4abe91c2f4176db979c7e079dc3c8b09adb4f98630fb51b97f1589a7232bdccd",
+          "cssHash": "fcbfb54d085f4ba87613ba0e52b19527c0c12079ebaf4ab4d54cda78b99900cc",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "41c14b09ce899c3f504bcf77013e90089176263d4f143e777006472a571ae3a3"
+        }
+      }
+    }
+  ]
 }
