@@ -1,0 +1,21 @@
+Currently selected nodes:
+- 3364:2516: Frame 6
+
+
+<frame id="3364:2516" name="Frame 6" x="1894" y="-3308" width="649" height="373">
+  <rounded-rectangle id="3364:2490" name="Rectangle 1" x="0" y="0" width="97" height="97" />
+  <rounded-rectangle id="3364:2491" name="Rectangle 2" x="138" y="0" width="97" height="97" />
+  <rounded-rectangle id="3364:2493" name="Rectangle 3" x="276" y="0" width="97" height="97" />
+  <rounded-rectangle id="3364:2495" name="Rectangle 4" x="0" y="138" width="97" height="97" />
+  <rounded-rectangle id="3364:2496" name="Rectangle 5" x="138" y="138" width="97" height="97" />
+  <rounded-rectangle id="3364:2497" name="Rectangle 6" x="276" y="138" width="97" height="97" />
+  <rounded-rectangle id="3364:2503" name="Rectangle 10" x="414" y="0" width="97" height="97" />
+  <rounded-rectangle id="3364:2504" name="Rectangle 11" x="414" y="138" width="97" height="97" />
+  <rounded-rectangle id="3364:2506" name="Rectangle 12" x="414" y="276" width="97" height="97" />
+  <rounded-rectangle id="3364:2507" name="Rectangle 13" x="552" y="276" width="97" height="97" />
+  <rounded-rectangle id="3364:2499" name="Rectangle 7" x="0" y="276" width="97" height="97" />
+  <rounded-rectangle id="3364:2500" name="Rectangle 8" x="138" y="276" width="97" height="97" />
+  <rounded-rectangle id="3364:2501" name="Rectangle 9" x="276" y="276" width="97" height="97" />
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

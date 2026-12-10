@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "components": {
+    "IconButton": {
+      "reviewVersion": 2,
+      "reviewer": "Kary Ng",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/ij8RmKRqczK5m62XTs9Sel/kary-hw?node-id=389-7765&m=dev"
+      },
+      "scope": [
+        {
+          "props": {
+            "variant": "primary",
+            "size": "lg",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "lg",
+            "disabled": true,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "lg",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "lg",
+            "disabled": true,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "sm",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "sm",
+            "disabled": true,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: PrimaryDefault, PrimaryHover, PrimaryPressed, PrimaryFocus, PrimaryDisabled, SecondaryDefault, SecondaryHover, SecondaryPressed, SecondaryFocus, SecondaryDisabled, ArrowDefault, ArrowHover, ArrowPressed, ArrowFocus, ArrowDisabled; appearance:true, pointer:true, keyboard:true, disabled:true; yes",
+      "reviewedAt": "2026-12-10T07:31:48.137Z",
+      "note": "yes",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        },
+        {
+          "id": "disabled",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "PrimaryDefault",
+          "file": "src/components/IconButton/IconButton.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "lg",
+            "type": "button"
+          }
+        },
+        {
+          "story": "PrimaryHover",
+          "file": "src/components/IconButton/IconButton.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "lg",
+            "type": "button"
+          }
+        },
+        {
+          "story": "PrimaryPressed",
+          "file": "src/components/IconButton/IconButton.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "lg",
+            "type": "button"
+          }
+        },
+        {
+          "story": "PrimaryFocus",
+          "file": "src/components/IconButton/IconButton.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "lg",
+            "type": "button"
+          }
+        },
+        {
+          "story": "PrimaryDisabled",
+          "file": "src/components/IconButton/IconButton.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "lg",
+            "disabled": true,
+            "type": "button"
+          }
+        },
+        {
+          "story": "SecondaryDefault",
+          "file": "src/components/IconButton/IconButton.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "lg",
+            "type": "button"
+          }
+        },
+        {
+          "story": "SecondaryHover",
+          "file": "src/components/IconButton/IconButton.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "lg",
+            "type": "button"
+          }
+        },
+        {
+          "story": "SecondaryPressed",
+          "file": "src/components/IconButton/IconButton.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "lg",
+            "type": "button"
+          }
+        },
+        {
+          "story": "SecondaryFocus",
+          "file": "src/components/IconButton/IconButton.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "lg",
+            "type": "button"
+          }
+        },
+        {
+          "story": "SecondaryDisabled",
+          "file": "src/components/IconButton/IconButton.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "lg",
+            "disabled": true,
+            "type": "button"
+          }
+        },
+        {
+          "story": "ArrowDefault",
+          "file": "src/components/IconButton/IconButton.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "sm",
+            "type": "button"
+          }
+        },
+        {
+          "story": "ArrowHover",
+          "file": "src/components/IconButton/IconButton.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "sm",
+            "type": "button"
+          }
+        },
+        {
+          "story": "ArrowPressed",
+          "file": "src/components/IconButton/IconButton.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "sm",
+            "type": "button"
+          }
+        },
+        {
+          "story": "ArrowFocus",
+          "file": "src/components/IconButton/IconButton.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "sm",
+            "type": "button"
+          }
+        },
+        {
+          "story": "ArrowDisabled",
+          "file": "src/components/IconButton/IconButton.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "sm",
+            "disabled": true,
+            "type": "button"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "9a9acfda8b0cdfd9a7379f53e62165edde4bf435e78e28ff2c6837512a91dcaa",
+        "cssHash": "325c02166324e4fb7f1f3960ef8ac536e0a7c72f0757facad5451d8c4d322ab1",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "e138fc5ec4525d23eaf8db49f388a51523e0ac06fd8dfce099888c5037020e7d"
+      }
+    }
+  }
+}
